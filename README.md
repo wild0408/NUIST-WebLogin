@@ -8,23 +8,23 @@
 - **自动获取本机真实 IP**：无论你是多网卡还是复杂的路由环境，脚本都能通过巧妙的方式自动探测连接到认证服务器 (10.255.255.16) 时使用的真实局域网 IP。
 - **多语言双版本双擎**：
   - 
-uist_login.py: 依赖 cryptography 的标准 Python 实现，适合 Windows 或装有 Python 环境的设备。
+nuist_login.py: 依赖 cryptography 的标准 Python 实现，适合 Windows 或装有 Python 环境的设备。
   - 
-uist_login.sh: 纯 Linux 工具链实现，仅依赖内置的 curl, openssl, hexdump, sha256sum，适合 OpenWrt、NAS、及各种无 Python 环境的轻量级 Linux 终端。
+nuist_login.sh: 纯 Linux 工具链实现，仅依赖内置的 curl, openssl, hexdump, sha256sum，适合 OpenWrt、NAS、及各种无 Python 环境的轻量级 Linux 终端。
 
 ## 🚀 快速使用
 
 ### 步骤 1: 修改账号配置
 不论你使用哪个版本的脚本，请使用文本编辑器打开脚本（
-uist_login.py 或 
-uist_login.sh），在文件头部的配置区填入你的信息：
+nuist_login.py 或 
+nuist_login.sh），在文件头部的配置区填入你的信息：
 
 `python
 # 示例配置区
 USERNAME="手机号"    # 你的手机号
-PASSWORD="你的密码"         # 校园网密码
-IFAUTOLOGIN="1"           # 1代表下次自动登录
-CHANNEL="2"               # 出口通道对应数字 (0: 校园网, 1: 电信, 2: 移动, 3: 联通)
+PASSWORD="你的密码"  # 校园网密码
+IFAUTOLOGIN="1"     # 1代表下次自动登录
+CHANNEL="2"         # 出口通道对应数字 (0: 校园网, 1: 电信, 2: 移动, 3: 联通)
 `
 
 ### 步骤 2: 运行脚本
